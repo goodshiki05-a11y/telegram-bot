@@ -12,7 +12,7 @@ logging.basicConfig(
     level=logging.INFO
 )
 
-TOKEN = "9248628564:AAFRJjPTMf69GNf4qPnD7EywXTEokzqV_hU"
+TOKEN = "9248628564:AAHIPM-i9H4WJ3FedaqgrHeFzzTNsN9AO-4"
 
 VIP_LINK_1 = "https://t.me/+c6cK0y1bYHc2M2Qy"
 VIP_LINK_2 = "https://t.me/+aDx8i46rgz1mMmQy"
