@@ -1,7 +1,7 @@
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, ChatJoinRequestHandler, ContextTypes
 
-TOKEN = "8647126204:AAHjBwpLGvQWIXWyhbbRLtjcSaz6kqXK3Rg"
+TOKEN = "9248628564:AAHIORUz1aXD5MSZbdcDSsQQijAWSrf4q_k"
 
 VIP_LINK_1 = "https://t.me/+c6cK0y1bYHc2M2Qy"
 VIP_LINK_2 = "https://t.me/+aDx8i46rgz1mMmQy"
